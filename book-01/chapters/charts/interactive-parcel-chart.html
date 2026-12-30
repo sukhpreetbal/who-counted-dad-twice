@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive parcel chart — Chapters 14–15</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;color:#101820;line-height:1.55}a{color:#1B365D}h1{line-height:1.2}.card{border:2px solid #101820;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0}.gold{background:#FFDB52}code{background:#F4F6F8;padding:.1rem .3rem;border-radius:4px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #101820;padding:.5rem;text-align:left}@media print{body{margin:0}.noprint{display:none}}
+.bar-row{display:flex;align-items:center;gap:.6rem;margin:.4rem 0}
+.bar-label{width:9rem;text-align:right}
+.bar-track{flex:1;background:#EEF5F7;height:1.6rem;position:relative}
+.bar{height:100%}
+.bar-value{width:7rem}
+</style></head><body>
+<h1>The parcel audit, interactively</h1>
+<p>Print freezes this chart into Figure 15.1 plus a table, because
+paper has no mouse (Chapter 14). Here in the companion, hover or tap
+a bar to see the orders behind it. The numbers are the printed week's:
+CityPost 2 of 6 late (33.3%), NorthStar 4 of 6 late (66.7%); exposure
+$40 vs $44; paid (unique payments) $40 vs $36.</p>
+
+<h2>Late orders (%)</h2>
+<div class="bar-row"><span class="bar-label">CityPost</span>
+<div class="bar-track"><div class="bar" style="width:33.3%;background:#9db3c4"
+title="CityPost late orders: 2002, 2005 — 2 of 6"></div></div>
+<span class="bar-value">33.3% (2 of 6)</span></div>
+<div class="bar-row"><span class="bar-label">NorthStar</span>
+<div class="bar-track"><div class="bar" style="width:66.7%;background:#33475b"
+title="NorthStar late orders: 3001, 3002, 3003, 3006 — 4 of 6"></div></div>
+<span class="bar-value">66.7% (4 of 6)</span></div>
+
+<h2>Refund exposure vs paid ($)</h2>
+<div class="bar-row"><span class="bar-label">CityPost owed</span>
+<div class="bar-track"><div class="bar" style="width:80%;background:#33475b"
+title="CityPost exposure: $20 + $20 = $40"></div></div>
+<span class="bar-value">$40</span></div>
+<div class="bar-row"><span class="bar-label">CityPost paid</span>
+<div class="bar-track"><div class="bar" style="width:80%;background:#d7dee5"
+title="CityPost paid in full: P501 $20 + P502 $20 (counted once)"></div></div>
+<span class="bar-value">$40</span></div>
+<div class="bar-row"><span class="bar-label">NorthStar owed</span>
+<div class="bar-track"><div class="bar" style="width:88%;background:#33475b"
+title="NorthStar exposure: $8 + $8 + $20 + $8 = $44"></div></div>
+<span class="bar-value">$44</span></div>
+<div class="bar-row"><span class="bar-label">NorthStar paid</span>
+<div class="bar-track"><div class="bar" style="width:72%;background:#d7dee5"
+title="NorthStar paid $36; $8 unpaid on disputed order 3006"></div></div>
+<span class="bar-value">$36</span></div>
+
+<p>Zero baselines, direct labels, meaning that survives black-and-white
+printing — the same rules as print, with hover as a bonus, never as
+the only carrier of a number.</p>
+</body></html>
