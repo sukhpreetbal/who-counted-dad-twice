@@ -1,0 +1,15 @@
+order_id,courier,zone,address,shipped_date,promised_date,delivered_date,order_value,delivery_fee
+5001,CityPost,urban,"Mohali, Punjab",2026-05-11,2026-05-13,2026-05-14,92,8
+5002,CityPost,rural,"Village Road, Punjab",2026-05-12,2026-05-15,2026-05-14,118,20
+5003,CityPost,urban,"Mohali, Punjab",2026-05-13,2026-05-15,2026-05-14,64,8
+5004,CityPost,rural,"Village Road, Punjab",2026-05-14,2026-05-17,2026-05-18,137,20
+5005,CityPost,urban,"Mohali, Punjab",2026-05-11,2026-05-13,2026-05-13,58,8
+5006,CityPost,rural,"Village Road, Punjab",2026-05-12,2026-05-15,2026-05-15,101,20
+5007,CityPost,urban,"Mohali, Punjab",2026-05-13,2026-05-15,2026-05-13,77,8
+5008,NorthStar,urban,"Mohali, Punjab",2026-05-14,2026-05-16,2026-05-16,84,8
+5009,NorthStar,rural,"Village Road, Punjab",2026-05-11,2026-05-14,2026-05-16,149,20
+5010,NorthStar,urban,"Mohali, Punjab",2026-05-12,2026-05-14,2026-05-15,69,8
+5011,NorthStar,rural,"Village Road, Punjab",2026-05-13,2026-05-16,2026-05-15,112,20
+5012,NorthStar,urban,"Mohali, Punjab",2026-05-14,2026-05-16,2026-05-15,95,8
+5013,NorthStar,rural,"Village Road, Punjab",2026-05-11,2026-05-14,2026-05-15,126,20
+5014,NorthStar,urban,"Mohali, Punjab",2026-05-12,2026-05-14,2026-05-14,73,8
