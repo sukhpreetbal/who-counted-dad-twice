@@ -1,0 +1,5 @@
+experiment,group,visitors,orders,refunds,median_latency_s
+checkout_fresh,control,8012,801,16,1.79
+checkout_fresh,treatment,7988,879,21,1.84
+search_test_fresh,control,5005,505,,
+search_test_fresh,treatment,4995,498,,
