@@ -1,0 +1,5 @@
+experiment,group,visitors,orders,refunds,median_latency_s
+checkout_redesign_variation,control,6010,613,13,1.82
+checkout_redesign_variation,treatment,5990,671,17,1.85
+banner_test_variation,control,5500,550,,
+banner_test_variation,treatment,4500,540,,
